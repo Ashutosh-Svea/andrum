@@ -1,0 +1,278 @@
+*clear, usable screen + button map*. No fluff, no speculation — just what belongs where, and why.
+
+Below is a *first-pass IA (information architecture)* for the app.
+
+---
+
+# APP OVERVIEW (B2C)
+
+*Core idea:*
+A day-shaped, embodied companion that quietly supports you during work hours — before, during, and after work — with optional situational practices, sound, movement, and language support.
+
+---
+
+# HOME SCREEN (Main Hub)
+
+*Purpose:*
+Orientation + quick access.
+This is not a feed.
+
+### Elements on Home
+
+1. *Status Line (top)*
+
+* “Workday: Active” / “Clocked Out”
+* Current time block: Morning / Focus / Lunch / Afternoon / End of Day
+
+2. *Primary Action Button (large)*
+
+* Contextual:
+
+  * “Clock In (to Yourself)”
+  * “Take a Break”
+  * “Calm Lunch”
+  * “Clock Out”
+
+This changes automatically based on time.
+
+3. *Secondary Quick Actions (small buttons)*
+
+* *Situations*
+* *Sound & Movement*
+* *Phrase Bank*
+
+---
+
+# BUTTON 1: COMPANION (Day Flow)
+
+(Could be the Home default or its own tab)
+
+### Purpose
+
+Your *personal workday companion* from 08–17 (user-defined).
+
+### Setup Screen
+
+* Work start time
+* Work end time
+* Lunch time + duration
+* Optional: meeting-heavy / desk-heavy day
+
+### Companion Behavior
+
+* Gentle suggestions at:
+
+  * Start of day
+  * Mid-morning
+  * Lunch
+  * Afternoon
+  * End of day
+* Never mandatory
+* Never nagging
+
+### Suggested Practices in Companion Mode
+
+* Clock In
+* Movement & Breath Breaks
+* Calm Lunch
+* Check-ins
+* Clock Out
+
+---
+
+# BUTTON 2: SITUATIONS
+
+*Label options:*
+
+* “What’s happening?”
+* “Situations”
+* “Right Now”
+
+### Purpose
+
+User-driven support for *specific states or events*.
+
+### Situation Categories
+
+#### Social
+
+* Fika
+* Team-building
+* Meetings
+* Presenting
+* Entering a room
+
+Includes:
+
+* The Social Bunny
+* Before Important Presentation
+
+---
+
+#### Regulation
+
+* Overstimulated
+* Anxious
+* Frozen
+* Wired / tired
+
+---
+
+#### Boosting (Before)
+
+* Before meeting
+* Before delivery
+* Before confrontation
+* Before performance
+
+---
+
+#### Soothing (After)
+
+* The Soother
+* After heady meeting
+* After high mental load
+* After angry customer
+
+---
+
+#### Resetting
+
+* Boundary crossed
+* Aggressive coworker
+* Space encroached
+* Emotional residue
+
+---
+
+#### Sovereignty
+
+* Posture check
+* Body scan
+* Space awareness
+* Reclaiming body
+
+Each situation opens:
+
+* A short embodied practice
+* Optional soundscape
+* Minimal on-screen copy
+
+---
+
+# BUTTON 3: SOUND & MOVEMENT
+
+### Purpose
+
+Quick access to *2–3 minute sound-supported regulation*.
+
+### Sound Categories
+
+* Release / Discharge
+* Soothe / Downshift
+* Ground / Contain
+* Activate / Prepare
+* Neutral Focus
+
+### Each Sound Includes
+
+* Duration: 1–3 min
+* One sentence movement cue
+* Big stop button
+* No tracking
+
+Used:
+
+* Inside practices
+* Or standalone
+
+---
+
+# BUTTON 4: PHRASE BANK
+
+### Purpose
+
+Support *integrity and boundaries at work*.
+
+### Categories
+
+* Asking for time
+* Saying no
+* Setting limits
+* Clarifying expectations
+* Ending conversations
+
+### Features
+
+* English / Swedish toggle
+* Tone options:
+
+  * Neutral
+  * Polite
+  * Firm
+  * Minimal
+* Copy-to-clipboard
+
+No coaching. Just language.
+
+---
+
+# BUTTON 5 (OPTIONAL): NOTES / WRITE
+
+(Optional MVP+)
+
+### Purpose
+
+Private reflection and discharge.
+
+* Short writing
+* No prompts unless user wants
+* Not shared
+* Not analyzed
+
+---
+
+# SETTINGS
+
+### Includes
+
+* Work hours
+* Lunch time
+* Notification preferences
+* Language
+* Sound on/off
+* Companion mode on/off
+
+---
+
+# WHAT IS NOT IN THE APP
+
+* Social feeds
+* Anonymous venting
+* Metrics
+* Streaks
+* Mood tracking graphs
+* Gamification
+
+---
+
+# USER FLOW (AT A GLANCE)
+
+1. Open app → see current workday phase
+2. Tap suggested action *or* choose a situation
+3. Do 1–3 min embodied practice
+4. Close app and continue life
+
+That’s it.
+
+---
+
+## CORE BUTTON SUMMARY (one screen mental model)
+
+* *Home / Companion*
+* *Situations*
+* *Sound & Movement*
+* *Phrase Bank*
+* (Optional) Notes
+
+---

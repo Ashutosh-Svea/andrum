@@ -1,0 +1,1063 @@
+*clear, usable screen + button map*. No fluff, no speculation — just what belongs where, and why.
+
+Below is a *first-pass IA (information architecture)* for the app.
+
+---
+
+# APP OVERVIEW (B2C)
+
+*Core idea:*
+A day-shaped, embodied companion that quietly supports you during work hours — before, during, and after work — with optional situational practices, sound, movement, and language support.
+
+---
+
+# HOME SCREEN (Main Hub)
+
+*Purpose:*
+Orientation + quick access.
+This is not a feed.
+
+### Elements on Home
+
+1. *Status Line (top)*
+
+* “Workday: Active” / “Clocked Out”
+* Current time block: Morning / Focus / Lunch / Afternoon / End of Day
+
+2. *Primary Action Button (large)*
+
+* Contextual:
+
+  * “Clock In (to Yourself)”
+  * “Take a Break”
+  * “Calm Lunch”
+  * “Clock Out”
+
+This changes automatically based on time.
+
+3. *Secondary Quick Actions (small buttons)*
+
+* *Situations*
+* *Sound & Movement*
+* *Phrase Bank*
+
+---
+
+# BUTTON 1: COMPANION (Day Flow)
+
+(Could be the Home default or its own tab)
+
+### Purpose
+
+Your *personal workday companion* from 08–17 (user-defined).
+
+### Setup Screen
+
+* Work start time
+* Work end time
+* Lunch time + duration
+* Optional: meeting-heavy / desk-heavy day
+
+### Companion Behavior
+
+* Gentle suggestions at:
+
+  * Start of day
+  * Mid-morning
+  * Lunch
+  * Afternoon
+  * End of day
+* Never mandatory
+* Never nagging
+
+### Suggested Practices in Companion Mode
+
+* Clock In
+* Movement & Breath Breaks
+* Calm Lunch
+* Check-ins
+* Clock Out
+
+---
+
+# BUTTON 2: SITUATIONS
+
+*Label options:*
+
+* “What’s happening?”
+* “Situations”
+* “Right Now”
+
+### Purpose
+
+User-driven support for *specific states or events*.
+
+### Situation Categories
+
+#### Social
+
+* Fika
+* Team-building
+* Meetings
+* Presenting
+* Entering a room
+
+Includes:
+
+* The Social Bunny
+* Before Important Presentation
+
+---
+
+#### Regulation
+
+* Overstimulated
+* Anxious
+* Frozen
+* Wired / tired
+
+---
+
+#### Boosting (Before)
+
+* Before meeting
+* Before delivery
+* Before confrontation
+* Before performance
+
+---
+
+#### Soothing (After)
+
+* The Soother
+* After heady meeting
+* After high mental load
+* After angry customer
+
+---
+
+#### Resetting
+
+* Boundary crossed
+* Aggressive coworker
+* Space encroached
+* Emotional residue
+
+---
+
+#### Sovereignty
+
+* Posture check
+* Body scan
+* Space awareness
+* Reclaiming body
+
+Each situation opens:
+
+* A short embodied practice
+* Optional soundscape
+* Minimal on-screen copy
+
+---
+
+# BUTTON 3: SOUND & MOVEMENT
+
+### Purpose
+
+Quick access to *2–3 minute sound-supported regulation*.
+
+### Sound Categories
+
+* Release / Discharge
+* Soothe / Downshift
+* Ground / Contain
+* Activate / Prepare
+* Neutral Focus
+
+### Each Sound Includes
+
+* Duration: 1–3 min
+* One sentence movement cue
+* Big stop button
+* No tracking
+
+Used:
+
+* Inside practices
+* Or standalone
+
+---
+
+# BUTTON 4: PHRASE BANK
+
+### Purpose
+
+Support *integrity and boundaries at work*.
+
+### Categories
+
+* Asking for time
+* Saying no
+* Setting limits
+* Clarifying expectations
+* Ending conversations
+
+### Features
+
+* English / Swedish toggle
+* Tone options:
+
+  * Neutral
+  * Polite
+  * Firm
+  * Minimal
+* Copy-to-clipboard
+
+No coaching. Just language.
+
+---
+
+# BUTTON 5 (OPTIONAL): NOTES / WRITE
+
+(Optional MVP+)
+
+### Purpose
+
+Private reflection and discharge.
+
+* Short writing
+* No prompts unless user wants
+* Not shared
+* Not analyzed
+
+---
+
+# SETTINGS
+
+### Includes
+
+* Work hours
+* Lunch time
+* Notification preferences
+* Language
+* Sound on/off
+* Companion mode on/off
+
+---
+
+# WHAT IS NOT IN THE APP
+
+* Social feeds
+* Anonymous venting
+* Metrics
+* Streaks
+* Mood tracking graphs
+* Gamification
+
+---
+
+# USER FLOW (AT A GLANCE)
+
+1. Open app → see current workday phase
+2. Tap suggested action *or* choose a situation
+3. Do 1–3 min embodied practice
+4. Close app and continue life
+
+That’s it.
+
+---
+
+## CORE BUTTON SUMMARY (one screen mental model)
+
+* *Home / Companion*
+* *Situations*
+* *Sound & Movement*
+* *Phrase Bank*
+* (Optional) Notes
+
+---
+
+
+Bhairavi Ji
+This app is:
+
+A day-shaped embodied companion
+
+Organized by time + situation
+
+Grounded in sovereignty, not optimization
+
+Fun, bold, dry, humane
+
+Private, not performative
+
+
+1. The Core Structure (this is the right call)
+
+You’re right:
+time + situation beats content libraries.
+
+So the app has two primary axes:
+
+A) 🕒 Time / Day Flow (the companion mode)
+
+This is the default experience.
+
+Example setup
+
+Workday: 08:00–17:00
+
+Lunch: 12:00–12:45
+
+Optional: meetings-heavy / desk-heavy / social-heavy day
+
+Once set, the app becomes:
+
+“I’ve got you. I’ll quietly watch the clock and your state.”
+
+Not surveillance — care.
+
+This alone differentiates you from most wellness apps.
+
+B) 🧠 Situations & States (on-demand intelligence)
+
+This is where personality and depth live.
+
+At any moment, the user can say:
+
+“This is happening right now.”
+
+And the app responds with embodied options, not advice.
+
+2. The Day Flow Categories (clean + minimal)
+
+These should feel inevitable, almost boring — which makes them trustworthy.
+
+🌅 Start of Day
+
+Clock In (to Yourself)
+
+Enter the Workforce
+
+Human Online
+
+Purpose:
+
+Orientation
+
+Posture
+
+Choice
+
+Presence
+
+🔁 During the Day (recurring)
+
+Movement & Breath Break
+
+Check Back In
+
+Sovereignty Scan
+
+Short. Repeatable. Non-dramatic.
+
+🍽️ Lunch
+
+Calm Lunch
+
+Present Eating
+
+Digest & Rest
+
+This deserves its own category, not buried.
+
+🌆 End of Day
+
+Clock Out
+
+Close the Tabs
+
+Leave Work at Work
+
+This is preventative mental health, whether or not you say so.
+
+3. Situations & States (your expressive layer)
+
+These live under “What’s happening?”
+
+Suggested high-level categories (very good instinct here)
+👥 Social
+
+Fika
+
+Team-building
+
+Meetings
+
+Presenting
+
+Small talk fatigue
+
+Includes:
+
+The Social Bunny
+
+Before Important Presentation
+
+“Entering a Room”
+
+“Being Seen”
+
+🧘 Regulation
+
+Overstimulated
+
+Anxious
+
+Dissociated
+
+Frozen
+
+Wired but tired
+
+Simple body-first practices.
+
+⚡ Boosting (pre)
+
+Before meeting
+
+Before delivery
+
+Before confrontation
+
+Before performance
+
+This is not hype — it’s supporting readiness.
+
+🌊 Soothing (post)
+
+The Soother
+
+After heady meeting
+
+After high mental load
+
+After angry customer
+
+This is where people will fall in love with the app.
+
+🔄 Resetting
+
+Angry customer
+
+Aggressive coworker
+
+Boundary crossed
+
+Space invaded
+
+“I need my body back”
+
+Short, strong, reclaiming.
+
+🛡️ Sovereignty (this is your philosophical core)
+
+Posture check
+
+Space awareness
+
+Body ownership
+
+“Am I bracing?”
+
+“Where am I holding?”
+
+This category quietly carries Siddha depth without naming it.
+
+4. Companion Mode (“My Personal HR” — but better)
+
+This is subtle and powerful.
+
+What it does
+
+Knows your work hours
+
+Knows your lunch
+
+Offers suggestions at natural transition points
+
+Never nags
+
+Never shames
+
+Example messages
+
+“Pause for 60 seconds?”
+
+“Drop your shoulders.”
+
+“Lunch is coming. No rush.”
+
+“You don’t need to carry this.”
+
+“You’re allowed to stop.”
+
+Dry. Sparse. Humane.
+
+Yes — this is the HR people wish they had.
+
+5. Phrase Library (Integrity Tools)
+
+This is a standalone value pillar.
+
+Categories
+
+Asking for time
+
+Saying no
+
+Setting limits
+
+Clarifying expectations
+
+Ending conversations
+
+Language support
+
+English 🇬🇧
+
+Swedish 🇸🇪
+
+Tone toggles:
+
+Neutral
+
+Polite
+
+Firm
+
+Minimal
+
+This builds boundary literacy, not confrontation.
+
+6. “Helping Comments” from the App
+
+Yes — but keep them:
+
+Sparse
+
+Optional
+
+Not chatty
+
+Not AI-therapist-y
+
+Think of them as margin notes, not conversations.
+
+Examples:
+
+“There is only one of you.”
+
+“You’re doing enough.”
+
+“Hydrate.”
+
+“Be clear. Be kind.”
+
+No streaks. No praise loops.
+
+Core Reframe (B2C)
+
+This is not a “wellness app.”
+
+This is:
+
+A personal embodied ally for people who work in demanding, weird, social, cognitive environments — and don’t want to lose themselves doing it.
+
+Or, spicier:
+
+Work, but stay human
+
+Don’t let work eat your nervous system
+
+Be professional. Stay sovereign.
+
+Tone & Vibe (very important)
+
+You now get to be:
+
+Witty
+
+Dry
+
+Kind but not saccharine
+
+Slightly rebellious
+
+Body-based, not self-helpy
+
+Think:
+
+“I’ve got you. Let’s not make a big deal out of it.”
+
+No hustle culture worship.
+No toxic positivity.
+No “optimize yourself.”
+
+App Personality (this matters more than features)
+
+Imagine the app as:
+
+The friend who grounds you before you spiral
+
+The one who reminds you to eat, breathe, sit back
+
+The one who doesn’t freak out when things get intense
+
+A bit like:
+
+“You’re fine. Let’s handle this properly.”
+
+Naming the Practices (have FUN here)
+
+You already started something great. Let’s expand that playful taxonomy.
+
+Start / Arrive
+
+Clock In (to Yourself)
+
+Enter the Day
+
+Boot Sequence
+
+Human Online
+
+Regulation & Pauses
+
+The Reset Button
+
+Micro-Landing
+
+Return to Body
+
+Two-Minute Rescue
+
+Emergency Nervous System Kit
+
+Social Survival 🧍‍♀️🧍‍♂️
+
+This is your killer category.
+
+The Social Bunny 🐇
+
+The Diplomat
+
+The Poker Face
+
+Soft Spine
+
+Stay Cool
+
+Not Today Satan (maybe hidden 😉)
+
+Dealing with Annoying / Aggressive People
+
+You can be cheeky without being mean.
+
+Shield Up
+
+Calm Under Fire
+
+No Absorbing
+
+You Don’t Have to Take This Home
+
+Neutral Face, Strong Core
+
+After Heavy Thinking
+
+Brain Drain
+
+Get Out of Your Head
+
+The Soother
+
+Mental Aftercare
+
+Unclench
+
+Lunch & Breaks 🍲
+
+Calm Lunch
+
+Eat Like a Mammal
+
+Pause & Chew
+
+Five Bites in Peace
+
+Lunch Without Content
+
+End of Day 🌒
+
+Clock Out (Properly)
+
+Leave Work at Work
+
+Close the Tabs
+
+System Shutdown
+
+You’re Done
+
+The Phrase Bank (now with personality)
+
+Because B2C = honesty.
+
+Examples:
+
+“I need a moment.”
+
+“That’s not possible today.”
+
+“Let me get back to you.”
+
+“I’m at capacity.”
+
+“I need clarity before I continue.”
+
+“I’ll pass on that.”
+
+“This doesn’t work for me.”
+
+Optional tone toggles:
+
+Neutral
+
+Polite
+
+Firm
+
+Ultra-minimal
+
+This becomes boundary literacy without therapy jargon.
+
+The Buddy / Motivator (keep it dry, not cringe)
+
+You nailed this instinctively. Some examples:
+
+“Drink water.”
+
+“Drop your shoulders.”
+
+“You’re allowed to pause.”
+
+“There is only one of you.”
+
+“Work is replaceable. Your nervous system isn’t.”
+
+“Do less. Do it well.”
+
+“Be kind. Be clear.”
+
+No exclamation marks. Ever. 😌
+
+Who Will Love This (B2C truth)
+
+Introverts
+
+Neurodivergent folks
+
+Highly sensitive people
+
+People who hate “wellness culture”
+
+Knowledge workers
+
+Artists trapped in corporate jobs
+
+Therapists, devs, designers, academics
+
+People who are good at their job but exhausted
+
+They don’t want fixing.
+They want support that doesn’t patronize.
+
+Visual Style (important now)
+
+Since it’s B2C, you can go:
+
+Calm, muted colors
+
+No stock smiling faces
+
+Minimal UI
+
+Big buttons
+
+Plain language
+
+Almost boring — in a soothing way
+
+Think:
+
+“This app doesn’t yell at you.”
+
+Monetization (quick B2C note)
+
+This feels right as:
+
+Paid app
+
+Or freemium with a strong paid tier
+
+Not ads. Never ads.
+
+People will pay for:
+
+“I feel less alone and less fried.”
+First: what you’re actually building (clarified)
+
+Not “emotional regulation” as therapy.
+Not “mindfulness” as compliance.
+
+This is more like:
+
+An embodied companion for staying sovereign, regulated, and human inside modern work.
+
+Or bluntly:
+
+How to not lose yourself at work.
+
+That alone is 🔥.
+
+Core framing ideas (pick one as the public face)
+
+You can rotate these depending on audience:
+
+Embodied Work Companion
+
+Inner Sovereignty at Work
+
+A calm, grounded way to meet the workday
+
+Support for nervous systems in modern workplaces
+
+For introverts, sensitives, thinkers, and deep workers
+
+You’re right to avoid Tantra language publicly — but the architecture is tantric-as-hell in the best way.
+
+Practice clusters (this is where it becomes elegant)
+
+Instead of a flat list, think states → transitions → social fields.
+
+1. 🟢 Start & Orientation
+
+Claiming the day before it claims you
+
+Intro to the workday (2–5 min)
+
+“Arriving in the body”
+
+Desk-based grounding
+
+Posture + breath to signal I am here
+
+Intention without pressure
+
+“I choose how I meet today.”
+
+2. 🟡 During the Day – Micro-Regulation
+
+Staying intact while doing
+
+Movement pauses (1–3 min)
+
+Body scans without introspection overload
+
+Reality checks (“What is actually happening right now?”)
+
+Power poses (but reframed as self-supporting posture, not dominance)
+
+Eye, jaw, neck, diaphragm reset
+
+These are interruptions, not retreats.
+
+3. 🔵 Social & Relational Fields (this is a BIG differentiator)
+
+Most apps avoid this. You lean in.
+
+a) Before social exposure
+
+“The Social Bunny” 🐇 (love this name, honestly)
+
+Preparing the nervous system for fika, mingling, meetings
+
+Breath + stance for openness without self-betrayal
+
+b) During friction
+
+The Diplomat
+(låg-affektivt bemötande without infantilizing the user)
+
+Embodied boundaries
+
+Staying calm without collapsing
+
+Practices for aggressive / annoying coworkers or customers
+
+c) After social drain
+
+Discharge tension held from others
+
+Reclaiming personal space
+
+Letting go of borrowed emotions
+
+This alone could sell the app.
+
+4. 🟣 Cognitive Load & Decompression
+
+After heavy meetings
+
+After intense thinking / screen time
+
+“The Soother” (great name)
+
+Nervous system downshifting
+
+Moving thoughts out of the head and back into the body
+
+And importantly:
+
+Not turning free time into “self-improvement time.”
+
+Which brings us to…
+
+5. 🌙 End of Day & Boundary Closure
+
+This is gold.
+
+Ending the workday ritually but secularly
+
+Resetting posture + breath
+
+Separating “work-self” from “home-self”
+
+Preventing work bleed into free time
+
+Simple somatic signals: the day is done
+
+Most burnout begins where this is missing.
+
+Calm Lunches 🍽️ (quietly revolutionary)
+
+This is very Nordic and very smart.
+
+Options:
+
+Silent lunch
+
+Guided eating presence
+
+Parasympathetic activation
+
+One-breath-per-bite experiment
+
+No moralizing about food
+
+Could be positioned as:
+
+“A different way to take lunch — optional, calm, human.”
+
+Companies will like this more than they admit.
+
+The Phrase Bank (EXTREMELY valuable)
+
+This is where introverts will cry tears of relief.
+
+A library of professional, embodied language, such as:
+
+“I need a moment to think before responding.”
+
+“Let me come back to this.”
+
+“I’m at capacity right now.”
+
+“I work best with clarity — could you restate the priority?”
+
+“I’m not available for that today.”
+
+No therapy. No conflict coaching.
+Just clean human language.
+
+This alone could be a standalone feature.
+
+Movement Library (keep it humble, credible)
+
+Yes to:
+
+Physio exercises
+
+Desk mobility
+
+Gentle yoga
+
+Tai chi / pilates-inspired micro-movements
+
+Key rule:
+
+Nothing that looks weird in an office.
+
+Everything must be:
+
+Clothes-on
+
+Chair-compatible
+
+Low spectacle
+
+Low commitment
+
+The “Buddy” aspect (careful, but promising)
+
+Not a chatty AI therapist.
+
+More like:
+
+Gentle check-ins
+
+Context-aware nudges
+
+Encouraging but not cringe
+
+Tone examples (you nailed this already):
+
+“You’re doing enough.”
+
+“There is only one of you.”
+
+“Your job is replaceable. Your body isn’t.”
+
+“Hydrate.”
+
+“Pause before you push.”
+
+Dry, grounded, not Instagram-y.
+
+Who this is secretly for (even if not stated)
+
+Introverts
+
+Highly sensitive people
+
+Neurodivergent folks
+
+Immigrants navigating work culture
+
+Knowledge workers
+
+People who function well but feel worn down
+
+That’s a big audience.
+Write to Tara Bhairavi
