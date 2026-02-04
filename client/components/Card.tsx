@@ -6,6 +6,7 @@ import Animated, {
   withSpring,
   WithSpringConfig,
 } from "react-native-reanimated";
+import * as Haptics from "expo-haptics";
 
 import { ThemedText } from "@/components/ThemedText";
 import { useTheme } from "@/hooks/useTheme";
@@ -18,6 +19,7 @@ interface CardProps {
   children?: React.ReactNode;
   onPress?: () => void;
   style?: ViewStyle;
+  compact?: boolean;
 }
 
 const springConfig: WithSpringConfig = {
@@ -53,6 +55,7 @@ export function Card({
   children,
   onPress,
   style,
+  compact = false,
 }: CardProps) {
   const { theme } = useTheme();
   const scale = useSharedValue(1);
@@ -64,22 +67,31 @@ export function Card({
   }));
 
   const handlePressIn = () => {
-    scale.value = withSpring(0.98, springConfig);
+    scale.value = withSpring(0.97, springConfig);
   };
 
   const handlePressOut = () => {
     scale.value = withSpring(1, springConfig);
   };
 
+  const handlePress = () => {
+    if (onPress) {
+      Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+      onPress();
+    }
+  };
+
   return (
     <AnimatedPressable
-      onPress={onPress}
+      onPress={handlePress}
       onPressIn={handlePressIn}
       onPressOut={handlePressOut}
       style={[
         styles.card,
+        compact ? styles.cardCompact : null,
         {
           backgroundColor: cardBackgroundColor,
+          borderColor: theme.border,
         },
         animatedStyle,
         style,
@@ -91,7 +103,7 @@ export function Card({
         </ThemedText>
       ) : null}
       {description ? (
-        <ThemedText type="small" style={styles.cardDescription}>
+        <ThemedText type="small" style={[styles.cardDescription, { color: theme.textSecondary }]}>
           {description}
         </ThemedText>
       ) : null}
@@ -103,12 +115,16 @@ export function Card({
 const styles = StyleSheet.create({
   card: {
     padding: Spacing.xl,
-    borderRadius: BorderRadius["2xl"],
+    borderRadius: BorderRadius.md,
+    borderWidth: 1,
+  },
+  cardCompact: {
+    padding: Spacing.lg,
   },
   cardTitle: {
-    marginBottom: Spacing.sm,
+    marginBottom: Spacing.xs,
   },
   cardDescription: {
-    opacity: 0.7,
+    opacity: 0.8,
   },
 });

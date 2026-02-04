@@ -3,13 +3,18 @@ import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { Feather } from "@expo/vector-icons";
 import { BlurView } from "expo-blur";
 import { Platform, StyleSheet } from "react-native";
+
 import HomeStackNavigator from "@/navigation/HomeStackNavigator";
-import ProfileStackNavigator from "@/navigation/ProfileStackNavigator";
+import SituationsStackNavigator from "@/navigation/SituationsStackNavigator";
+import SoundStackNavigator from "@/navigation/SoundStackNavigator";
+import PhrasesStackNavigator from "@/navigation/PhrasesStackNavigator";
 import { useTheme } from "@/hooks/useTheme";
 
 export type MainTabParamList = {
   HomeTab: undefined;
-  ProfileTab: undefined;
+  SituationsTab: undefined;
+  SoundTab: undefined;
+  PhrasesTab: undefined;
 };
 
 const Tab = createBottomTabNavigator<MainTabParamList>();
@@ -54,12 +59,32 @@ export default function MainTabNavigator() {
         }}
       />
       <Tab.Screen
-        name="ProfileTab"
-        component={ProfileStackNavigator}
+        name="SituationsTab"
+        component={SituationsStackNavigator}
         options={{
-          title: "Profile",
+          title: "Situations",
           tabBarIcon: ({ color, size }) => (
-            <Feather name="user" size={size} color={color} />
+            <Feather name="help-circle" size={size} color={color} />
+          ),
+        }}
+      />
+      <Tab.Screen
+        name="SoundTab"
+        component={SoundStackNavigator}
+        options={{
+          title: "Sound",
+          tabBarIcon: ({ color, size }) => (
+            <Feather name="headphones" size={size} color={color} />
+          ),
+        }}
+      />
+      <Tab.Screen
+        name="PhrasesTab"
+        component={PhrasesStackNavigator}
+        options={{
+          title: "Phrases",
+          tabBarIcon: ({ color, size }) => (
+            <Feather name="message-circle" size={size} color={color} />
           ),
         }}
       />

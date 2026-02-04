@@ -1,12 +1,19 @@
 import React from "react";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
+
 import MainTabNavigator from "@/navigation/MainTabNavigator";
-import ModalScreen from "@/screens/ModalScreen";
+import PracticeScreen from "@/screens/PracticeScreen";
+import SoundPlayerScreen from "@/screens/SoundPlayerScreen";
+import HistoryScreen from "@/screens/HistoryScreen";
+import SettingsScreen from "@/screens/SettingsScreen";
 import { useScreenOptions } from "@/hooks/useScreenOptions";
 
 export type RootStackParamList = {
   Main: undefined;
-  Modal: undefined;
+  Practice: { practiceId: string };
+  SoundPlayer: { soundscapeId: string };
+  History: undefined;
+  Settings: undefined;
 };
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
@@ -22,11 +29,37 @@ export default function RootStackNavigator() {
         options={{ headerShown: false }}
       />
       <Stack.Screen
-        name="Modal"
-        component={ModalScreen}
+        name="Practice"
+        component={PracticeScreen}
+        options={{
+          presentation: "fullScreenModal",
+          headerShown: false,
+          gestureEnabled: false,
+        }}
+      />
+      <Stack.Screen
+        name="SoundPlayer"
+        component={SoundPlayerScreen}
+        options={{
+          presentation: "fullScreenModal",
+          headerShown: false,
+          gestureEnabled: false,
+        }}
+      />
+      <Stack.Screen
+        name="History"
+        component={HistoryScreen}
         options={{
           presentation: "modal",
-          headerTitle: "Modal",
+          title: "History",
+        }}
+      />
+      <Stack.Screen
+        name="Settings"
+        component={SettingsScreen}
+        options={{
+          presentation: "modal",
+          title: "Settings",
         }}
       />
     </Stack.Navigator>
